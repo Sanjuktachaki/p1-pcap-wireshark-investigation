@@ -65,7 +65,7 @@ below. This format is used instead of a wide Markdown table so the
 document remains readable in GitHub and in plain-text editors such as
 Windows Notepad.
 
-### 4.1 Domain — `ncdn.nb6ds1.neufbox.neuf.fr`
+### 4.1 Domain — `ncdn.nb6dsl.neufbox.neuf.fr`
 
 * **Type:** Domain
 * **Packet evidence:** Packets 2 and 10
@@ -78,7 +78,7 @@ domain.
 * **Assessment:** High confidence that the domain appears in both DNS
 and HTTP observations.
 * **Correlation limitation:** Packet 6 has transaction ID `0x0004`, not
-`0x0002`, and its answer name is `http.service-ncdn.sfr.net`. 
+`0x0002`, and its answer name is `http.service-ncdn.sfr.net`.
 * **Disposition:** Retain as a candidate indicator. Maliciousness is not
 established.
 
@@ -95,7 +95,7 @@ established.
 data and as the destination of packet 10.
 * **Correlation limitation:** The DNS answer name in packet 6 differs
 from the HTTP Host value in packet 10. Do not claim that packet 6
-directly resolved `ncdn.nb6ds1.neufbox.neuf.fr`.
+directly resolved `ncdn.nb6dsl.neufbox.neuf.fr`.
 * **Disposition:** Retain as a candidate indicator. Maliciousness is not
 established.
 
@@ -165,7 +165,7 @@ established.
 
 ### 4.7 Inventory summary
 
-* **Domains:** `ncdn.nb6ds1.neufbox.neuf.fr`, `ipv4.icanhazip.com`,
+* **Domains:** `ncdn.nb6dsl.neufbox.neuf.fr`, `ipv4.icanhazip.com`,
 `ipv6.icanhazip.com`
 * **IPv4 addresses:** `93.17.156.250`, `216.69.252.100`
 * **IPv6 addresses:** `2606:f200:0:7:bad:f00d:d00d:1`
@@ -177,14 +177,14 @@ Correlation must be based on actual packet fields and DNS transaction
 identifiers, not merely on nearby packet numbers or similar-looking
 domain names.
 
-### 5.1 `ncdn.nb6ds1.neubox.neuf.fr` — correlation limitation
+### 5.1 `ncdn.nb6dsl.neubox.neuf.fr` — correlation limitation
 
-* Packet 2 is an AAAA DNS respond for `ncdn.nb6ds1.neufbox.neuf.fr`,
+* Packet 2 is an AAAA DNS respond for `ncdn.nb6dsl.neufbox.neuf.fr`,
 transaction ID `0x0002`.
 * Packet 6 is a DNS response with transaction ID `0x0004`; it contains A
 records for `http.service-ncdn.sfr.net`, including `93.17.156.250`.
 * Packet 10 is an HTTP GET whose Host value is
-`ncdn.nb6ds1.neubox.neuf.fr`, with destination `93.17.156.250`.
+`ncdn.nb6dsl.neubox.neuf.fr`, with destination `93.17.156.250`.
 
 The appearance of `93.17.156.250` as the packet 10
 destination is an observation, but the available evidence does not
