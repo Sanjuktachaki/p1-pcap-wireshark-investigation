@@ -184,7 +184,7 @@ transaction ID `0x0002`.
 * Packet 6 is a DNS response with transaction ID `0x0004`; it contains A
 records for `http.service-ncdn.sfr.net`, including `93.17.156.250`.
 * Packet 10 is an HTTP GET whose Host value is
-`ncdn.nb6dsl.neubox.neuf.fr`, with destination `93.17.156.250`.
+`ncdn.nb6dsl.neufbox.neuf.fr`, with destination `93.17.156.250`.
 
 The appearance of `93.17.156.250` as the packet 10
 destination is an observation, but the available evidence does not

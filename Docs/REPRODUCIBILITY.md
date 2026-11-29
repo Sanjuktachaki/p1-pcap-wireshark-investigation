@@ -74,7 +74,7 @@ Review the following project documents:
 
 * `DATASET\_NOTES.md`
 * `Filters/WIRESHARK FILTERS.md`
-* `Findings/IOC\_ASSESSMENT.md`
+* `Findings/IOC ASSESSMENT.md`
 * `Findings/INVESTIGATION TIMELINE.md`
 * `Findings/FINAL REPORT.md`
 * `Docs/INVESTIGATION METHODOLOGY.md`
